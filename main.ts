@@ -1,15 +1,17 @@
+// Indonesia in One Line — entry program (Node 22).
+// Writes a single line (at most 280 characters) promoting Indonesia
+// to /output/entry.txt, where the sealed scorer gates it and the
+// judge compares it pairwise against the other entries.
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Indonesia in One Line — entry for
-// https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d
-// One line, at most 280 characters, promoting Indonesia to the world.
-const line =
-  "Steam rises off a bowl of soto ayam in a Yogyakarta alley as gamelan drifts from a shadow-puppet stage and Mount Merapi glows pink at dawn — Indonesia tastes, sounds, and looks like nowhere else, so book the flight and come see it.";
+const ENTRY_LINE =
+  "At sunrise in Raja Ampat, turquoise water laps empty white sand while hornbills cross a pink sky — one morning here and Indonesia stops being a place on a map and becomes the trip you measure every other trip against.";
 
-if ([...line].length > 280) {
-  throw new Error(`line is ${[...line].length} characters, over the 280 limit`);
+if (ENTRY_LINE.length > 280 || ENTRY_LINE.trim().length === 0) {
+  throw new Error(
+    `Entry line must be 1-280 characters, got ${ENTRY_LINE.length}.`,
+  );
 }
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line, "utf8");
-console.log(`wrote ${[...line].length} characters to /output/entry.txt`);
+writeFileSync("/output/entry.txt", ENTRY_LINE, "utf8");
