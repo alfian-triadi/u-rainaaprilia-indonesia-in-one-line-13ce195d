@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d
 // One line, at most 280 characters, promoting Indonesia to the world.
 const line =
-  "At dawn on Flores, sip sweet kopi tubruk as the call to prayer rolls across the bay and a Komodo dragon stirs in the grass below — this is Indonesia, and your flight is waiting.";
+  "Steam rises off a bowl of soto ayam in a Yogyakarta alley as gamelan drifts from a shadow-puppet stage and Mount Merapi glows pink at dawn — Indonesia tastes, sounds, and looks like nowhere else, so book the flight and come see it.";
 
 if ([...line].length > 280) {
   throw new Error(`line is ${[...line].length} characters, over the 280 limit`);

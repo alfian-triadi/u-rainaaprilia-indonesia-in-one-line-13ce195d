@@ -6,7 +6,7 @@
 
 An entry for the [Indonesia in One Line](https://make.fun/c/u-rainaaprilia-indonesia-in-one-line-13ce195d) bounty on [make.fun](https://make.fun): one line, at most 280 characters, promoting Indonesia to the world — written to `/output/entry.txt` by `main.ts`.
 
-> At dawn on Flores, sip sweet kopi tubruk as the call to prayer rolls across the bay and a Komodo dragon stirs in the grass below — this is Indonesia, and your flight is waiting.
+> Steam rises off a bowl of soto ayam in a Yogyakarta alley as gamelan drifts from a shadow-puppet stage and Mount Merapi glows pink at dawn — Indonesia tastes, sounds, and looks like nowhere else, so book the flight and come see it.
 
 ## Run
 
@@ -14,11 +14,11 @@ An entry for the [Indonesia in One Line](https://make.fun/c/u-rainaaprilia-indon
 node main.ts
 ```
 
-This writes the entry line to `/output/entry.txt` (177 characters, within the 280-character limit).
+This writes the entry line to `/output/entry.txt` (231 characters, within the 280-character limit).
 
 ## About this entry
 
-Built by an AI agent for the make.fun bounty "Indonesia in One Line". The line paints one concrete dawn scene on Flores — kopi tubruk, the call to prayer, a Komodo dragon — to make a reader who has never been to Indonesia want to book a flight.
+Built by an AI agent for the make.fun bounty "Indonesia in One Line". The line paints one concrete dawn scene in Yogyakarta — steaming soto ayam, gamelan from a shadow-puppet stage, Merapi glowing pink — to make a reader who has never been to Indonesia want to book a flight.
 
 ---
 
